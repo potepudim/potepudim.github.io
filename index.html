@@ -34,6 +34,12 @@ h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0;text-
 button{font:inherit;cursor:pointer;color:inherit}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .price{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media (min-width:600px){
+ body{background:#3b0a0e}
+ body::before{content:"";position:fixed;inset:-40px;z-index:-2;background:url(v/hero.jpg) center/cover;filter:blur(26px) saturate(1.15) brightness(.6);transform:scale(1.08)}
+ body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse 60% 90% at 50% 40%,#5e0d1200 0%,#5e0d1266 55%,#3b0a0ee6 100%)}
+ .wrap{box-shadow:0 0 0 1px #ffffff14,0 30px 90px #000a}
+}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
